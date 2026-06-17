@@ -1,0 +1,61 @@
+USE FotoStudio2026;
+GO
+
+CREATE PROCEDURE VratiSveDodatneUsluge
+AS
+BEGIN
+    SELECT 
+        DodatnaUslugaID,
+        NazivDodatneUsluge,
+        Cena
+    FROM DodatneUsluge;
+END;
+GO
+
+CREATE PROCEDURE VratiDodatnuUsluguPoID
+    @DodatnaUslugaID INT
+AS
+BEGIN
+    SELECT 
+        DodatnaUslugaID,
+        NazivDodatneUsluge,
+        Cena
+    FROM DodatneUsluge
+    WHERE DodatnaUslugaID = @DodatnaUslugaID;
+END;
+GO
+
+CREATE PROCEDURE DodajDodatnuUslugu
+    @NazivDodatneUsluge NVARCHAR(100),
+    @Cena DECIMAL(10,2)
+AS
+BEGIN
+    INSERT INTO DodatneUsluge
+    (NazivDodatneUsluge, Cena)
+    VALUES
+    (@NazivDodatneUsluge, @Cena);
+END;
+GO
+
+CREATE PROCEDURE IzmeniDodatnuUslugu
+    @DodatnaUslugaID INT,
+    @NazivDodatneUsluge NVARCHAR(100),
+    @Cena DECIMAL(10,2)
+AS
+BEGIN
+    UPDATE DodatneUsluge
+    SET 
+        NazivDodatneUsluge = @NazivDodatneUsluge,
+        Cena = @Cena
+    WHERE DodatnaUslugaID = @DodatnaUslugaID;
+END;
+GO
+
+CREATE PROCEDURE ObrisiDodatnuUslugu
+    @DodatnaUslugaID INT
+AS
+BEGIN
+    DELETE FROM DodatneUsluge
+    WHERE DodatnaUslugaID = @DodatnaUslugaID;
+END;
+GO

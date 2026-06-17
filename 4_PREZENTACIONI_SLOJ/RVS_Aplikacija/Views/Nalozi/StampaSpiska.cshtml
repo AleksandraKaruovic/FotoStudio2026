@@ -1,0 +1,155 @@
+﻿@model List<BibliotekaKlasa.Modeli.NalogZaFotografisanje>
+@using BibliotekaKlasa.Modeli
+
+@{
+    ViewData["Title"] = "Štampa spiska naloga";
+    Layout = null;
+
+    List<Klijent> klijenti = ViewBag.Klijenti as List<Klijent>;
+    List<Korisnik> fotografi = ViewBag.Fotografi as List<Korisnik>;
+}
+
+<!DOCTYPE html>
+<html>
+<head>
+    <meta charset="utf-8" />
+    <title>Štampa spiska naloga</title>
+
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            margin: 30px;
+            color: #000;
+        }
+
+        h1, h2, h3 {
+            text-align: center;
+        }
+
+        .zaglavlje {
+            text-align: center;
+            margin-bottom: 30px;
+        }
+
+        .filter {
+            margin-bottom: 20px;
+            font-style: italic;
+        }
+
+        table {
+            width: 100%;
+            border-collapse: collapse;
+            font-size: 14px;
+        }
+
+        th, td {
+            border: 1px solid #000;
+            padding: 8px;
+            text-align: left;
+        }
+
+        th {
+            background-color: #eee;
+        }
+
+        .dugmad {
+            margin-bottom: 20px;
+        }
+
+        .datum-stampe {
+            margin-top: 20px;
+            text-align: right;
+            font-size: 13px;
+        }
+
+        @@media print {
+            .dugmad {
+                display: none;
+            }
+        }
+    </style>
+</head>
+<body>
+
+    <div class="dugmad">
+        <button onclick="window.print()">Štampaj</button>
+        <button onclick="window.history.back()">Nazad</button>
+    </div>
+
+    <div class="zaglavlje">
+        <h2>FOTO STUDIO „FOTO ART”</h2>
+        <p>Adresa: ____________________ | Telefon: ____________________ | Email: ____________________</p>
+        <h1>SPISAK NALOGA ZA FOTOGRAFISANJE</h1>
+    </div>
+
+    @if (!string.IsNullOrWhiteSpace(ViewBag.Filter))
+    {
+        <div class="filter">
+            Filtrirani spisak za pretragu: <strong>@ViewBag.Filter</strong>
+        </div>
+    }
+    else
+    {
+        <div class="filter">
+            Spisak svih naloga za fotografisanje
+        </div>
+    }
+
+    <table>
+        <thead>
+            <tr>
+                <th>ID naloga</th>
+                <th>Datum fotografisanja</th>
+                <th>Klijent</th>
+                <th>Fotograf</th>
+                <th>Vreme početka</th>
+                <th>Vreme završetka</th>
+                <th>Napomena</th>
+            </tr>
+        </thead>
+        <tbody>
+            @foreach (var nalog in Model)
+            {
+                var klijent = klijenti?.FirstOrDefault(k => k.KlijentID == nalog.KlijentID);
+                var fotograf = fotografi?.FirstOrDefault(f => f.KorisnikID == nalog.FotografID);
+
+                <tr>
+                    <td>@nalog.NalogID</td>
+                    <td>@nalog.DatumFotografisanja.ToString("dd.MM.yyyy")</td>
+
+                    <td>
+                        @if (klijent != null)
+                        {
+                            @($"{klijent.Ime} {klijent.Prezime}")
+                        }
+                        else
+                        {
+                            @nalog.KlijentID
+                        }
+                    </td>
+
+                    <td>
+                        @if (fotograf != null)
+                        {
+                            @($"{fotograf.Ime} {fotograf.Prezime}")
+                        }
+                        else
+                        {
+                            @nalog.FotografID
+                        }
+                    </td>
+
+                    <td>@nalog.VremePocetka</td>
+                    <td>@nalog.VremeZavrsetka</td>
+                    <td>@nalog.Napomena</td>
+                </tr>
+            }
+        </tbody>
+    </table>
+
+    <div class="datum-stampe">
+        Datum štampe: @DateTime.Now.ToString("dd.MM.yyyy HH:mm")
+    </div>
+
+</body>
+</html>

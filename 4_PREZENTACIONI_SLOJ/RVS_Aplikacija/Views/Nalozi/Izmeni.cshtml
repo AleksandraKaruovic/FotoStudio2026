@@ -1,0 +1,121 @@
+﻿@model RVS_Aplikacija.ViewModels.NalogViewModel
+
+@{
+    ViewData["Title"] = "Izmeni nalog";
+}
+
+<h2>Izmeni nalog za fotografisanje</h2>
+
+<form asp-action="Izmeni" method="post">
+    <div asp-validation-summary="All" class="text-danger"></div>
+
+    <input type="hidden" asp-for="NalogID" />
+    <input type="hidden" asp-for="Stavke[0].StavkaID" />
+
+    <div class="mb-3">
+        <label asp-for="DatumFotografisanja" class="form-label"></label>
+        <input asp-for="DatumFotografisanja" class="form-control" />
+        <span asp-validation-for="DatumFotografisanja" class="text-danger"></span>
+    </div>
+
+    <div class="mb-3">
+        <label asp-for="KlijentID" class="form-label"></label>
+        <select asp-for="KlijentID" asp-items="Model.Klijenti" class="form-control">
+            <option value="">-- Izaberite klijenta --</option>
+        </select>
+        <span asp-validation-for="KlijentID" class="text-danger"></span>
+    </div>
+
+    <div class="mb-3">
+        <label asp-for="FotografID" class="form-label"></label>
+        <select asp-for="FotografID" asp-items="Model.Fotografi" class="form-control">
+            <option value="">-- Izaberite fotografa --</option>
+        </select>
+        <span asp-validation-for="FotografID" class="text-danger"></span>
+    </div>
+
+    <div class="mb-3">
+        <label asp-for="VremePocetka" class="form-label"></label>
+        <input asp-for="VremePocetka" class="form-control" />
+        <span asp-validation-for="VremePocetka" class="text-danger"></span>
+    </div>
+
+    <div class="mb-3">
+        <label asp-for="VremeZavrsetka" class="form-label"></label>
+        <input asp-for="VremeZavrsetka" class="form-control" />
+        <span asp-validation-for="VremeZavrsetka" class="text-danger"></span>
+    </div>
+
+    <div class="mb-3">
+        <label asp-for="Napomena" class="form-label"></label>
+        <textarea asp-for="Napomena" class="form-control"></textarea>
+        <span asp-validation-for="Napomena" class="text-danger"></span>
+    </div>
+
+    <hr />
+
+    <h4>Stavka usluge</h4>
+
+    <div class="mb-3">
+        <label asp-for="Stavke[0].TipUslugeID" class="form-label"></label>
+        <select asp-for="Stavke[0].TipUslugeID" asp-items="Model.TipoviUsluga" class="form-control" id="tipUsluge">
+            <option value="">-- Izaberite tip usluge --</option>
+        </select>
+        <span asp-validation-for="Stavke[0].TipUslugeID" class="text-danger"></span>
+    </div>
+
+    <div class="mb-3">
+        <label asp-for="Stavke[0].DodatnaUslugaID" class="form-label"></label>
+        <select asp-for="Stavke[0].DodatnaUslugaID" asp-items="Model.DodatneUsluge" class="form-control" id="dodatnaUsluga">
+            <option value="">-- Izaberite dodatnu uslugu --</option>
+        </select>
+        <span asp-validation-for="Stavke[0].DodatnaUslugaID" class="text-danger"></span>
+    </div>
+
+    <div class="mb-3">
+        <label asp-for="Stavke[0].Trajanje" class="form-label"></label>
+        <input asp-for="Stavke[0].Trajanje" class="form-control" />
+        <span asp-validation-for="Stavke[0].Trajanje" class="text-danger"></span>
+    </div>
+
+    <div class="mb-3">
+        <label asp-for="Stavke[0].Cena" class="form-label"></label>
+        <input asp-for="Stavke[0].Cena" class="form-control" />
+        <span asp-validation-for="Stavke[0].Cena" class="text-danger"></span>
+    </div>
+
+    <button type="submit" class="btn btn-success">Sačuvaj izmene</button>
+    <a asp-action="Index" class="btn btn-secondary">Odustani</a>
+</form>
+
+@section Scripts {
+    <partial name="_ValidationScriptsPartial" />
+
+    <script>
+        document.getElementById("tipUsluge").addEventListener("change", function () {
+            var selectTip = document.getElementById("tipUsluge");
+            var izabraniTekst = selectTip.options[selectTip.selectedIndex].text;
+
+            if (!izabraniTekst || izabraniTekst === "-- Izaberite tip usluge --") {
+                return;
+            }
+
+            fetch('/Nalozi/VratiDodatnuUsluguZaTip?tipUsluge=' + encodeURIComponent(izabraniTekst))
+                .then(async response => {
+                    if (!response.ok) {
+                        var tekstGreske = await response.text();
+                        throw new Error(tekstGreske);
+                    }
+                    return response.json();
+                })
+                .then(data => {
+                    var dodatnaSelect = document.getElementById("dodatnaUsluga");
+                    dodatnaSelect.value = data.dodatnaUslugaID;
+                })
+                .catch(error => {
+                    console.log(error);
+                    alert(error.message);
+                });
+        });
+    </script>
+}

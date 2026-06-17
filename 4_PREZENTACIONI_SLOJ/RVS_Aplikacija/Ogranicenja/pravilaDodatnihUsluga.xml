@@ -1,0 +1,26 @@
+﻿<?xml version="1.0" encoding="utf-8" ?>
+<PravilaDodatnihUsluga>
+	<Pravilo>
+		<TipUsluge>Studio</TipUsluge>
+		<DodatnaUsluga>Rasveta</DodatnaUsluga>
+		<DodatnaUslugaObavezna>true</DodatnaUslugaObavezna>
+		<NapomenaObavezna>false</NapomenaObavezna>
+		<AutomatskoPopunjavanje>true</AutomatskoPopunjavanje>
+	</Pravilo>
+
+	<Pravilo>
+		<TipUsluge>Skola</TipUsluge>
+		<DodatnaUsluga>Scenografija</DodatnaUsluga>
+		<DodatnaUslugaObavezna>true</DodatnaUslugaObavezna>
+		<NapomenaObavezna>false</NapomenaObavezna>
+		<AutomatskoPopunjavanje>true</AutomatskoPopunjavanje>
+	</Pravilo>
+
+	<Pravilo>
+		<TipUsluge>Drugo</TipUsluge>
+		<DodatnaUsluga>Posebna napomena</DodatnaUsluga>
+		<DodatnaUslugaObavezna>true</DodatnaUslugaObavezna>
+		<NapomenaObavezna>true</NapomenaObavezna>
+		<AutomatskoPopunjavanje>true</AutomatskoPopunjavanje>
+	</Pravilo>
+</PravilaDodatnihUsluga>

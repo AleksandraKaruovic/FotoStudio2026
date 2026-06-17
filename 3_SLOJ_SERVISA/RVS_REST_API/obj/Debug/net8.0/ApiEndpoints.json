@@ -1,0 +1,44 @@
+[
+  {
+    "ContainingType": "RVS_REST_API.Controllers.ProveraApiController",
+    "Method": "VratiDodatnuUslugu",
+    "RelativePath": "api/ProveraApi/dodatna-usluga/{tipUsluge}",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "tipUsluge",
+        "Type": "System.String",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "RVS_REST_API.Controllers.ProveraApiController",
+    "Method": "ProveriDodatnuUslugu",
+    "RelativePath": "api/ProveraApi/provera",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "tipUsluge",
+        "Type": "System.String",
+        "IsRequired": false
+      },
+      {
+        "Name": "dodatnaUsluga",
+        "Type": "System.String",
+        "IsRequired": false
+      },
+      {
+        "Name": "napomena",
+        "Type": "System.String",
+        "IsRequired": false
+      }
+    ],
+    "ReturnTypes": []
+  }
+]

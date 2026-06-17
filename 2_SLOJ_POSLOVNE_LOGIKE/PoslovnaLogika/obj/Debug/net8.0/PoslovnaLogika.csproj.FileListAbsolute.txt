@@ -1,0 +1,17 @@
+C:\Users\Administrator\Desktop\FotoStudio2026\2_SLOJ_POSLOVNE_LOGIKE\PoslovnaLogika\bin\Debug\net8.0\XML\PravilaDodatnihUsluga.xml
+C:\Users\Administrator\Desktop\FotoStudio2026\2_SLOJ_POSLOVNE_LOGIKE\PoslovnaLogika\bin\Debug\net8.0\PoslovnaLogika.deps.json
+C:\Users\Administrator\Desktop\FotoStudio2026\2_SLOJ_POSLOVNE_LOGIKE\PoslovnaLogika\bin\Debug\net8.0\PoslovnaLogika.dll
+C:\Users\Administrator\Desktop\FotoStudio2026\2_SLOJ_POSLOVNE_LOGIKE\PoslovnaLogika\bin\Debug\net8.0\PoslovnaLogika.pdb
+C:\Users\Administrator\Desktop\FotoStudio2026\2_SLOJ_POSLOVNE_LOGIKE\PoslovnaLogika\bin\Debug\net8.0\BibliotekaKlasa.dll
+C:\Users\Administrator\Desktop\FotoStudio2026\2_SLOJ_POSLOVNE_LOGIKE\PoslovnaLogika\bin\Debug\net8.0\BibliotekaKlasa.pdb
+C:\Users\Administrator\Desktop\FotoStudio2026\2_SLOJ_POSLOVNE_LOGIKE\PoslovnaLogika\obj\Debug\net8.0\PoslovnaLogika.csproj.AssemblyReference.cache
+C:\Users\Administrator\Desktop\FotoStudio2026\2_SLOJ_POSLOVNE_LOGIKE\PoslovnaLogika\obj\Debug\net8.0\PoslovnaLogika.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Administrator\Desktop\FotoStudio2026\2_SLOJ_POSLOVNE_LOGIKE\PoslovnaLogika\obj\Debug\net8.0\PoslovnaLogika.AssemblyInfoInputs.cache
+C:\Users\Administrator\Desktop\FotoStudio2026\2_SLOJ_POSLOVNE_LOGIKE\PoslovnaLogika\obj\Debug\net8.0\PoslovnaLogika.AssemblyInfo.cs
+C:\Users\Administrator\Desktop\FotoStudio2026\2_SLOJ_POSLOVNE_LOGIKE\PoslovnaLogika\obj\Debug\net8.0\PoslovnaLogika.csproj.CoreCompileInputs.cache
+C:\Users\Administrator\Desktop\FotoStudio2026\2_SLOJ_POSLOVNE_LOGIKE\PoslovnaLogika\obj\Debug\net8.0\PoslovnaLogika.sourcelink.json
+C:\Users\Administrator\Desktop\FotoStudio2026\2_SLOJ_POSLOVNE_LOGIKE\PoslovnaLogika\obj\Debug\net8.0\Poslovna.5AADE7AF.Up2Date
+C:\Users\Administrator\Desktop\FotoStudio2026\2_SLOJ_POSLOVNE_LOGIKE\PoslovnaLogika\obj\Debug\net8.0\PoslovnaLogika.dll
+C:\Users\Administrator\Desktop\FotoStudio2026\2_SLOJ_POSLOVNE_LOGIKE\PoslovnaLogika\obj\Debug\net8.0\refint\PoslovnaLogika.dll
+C:\Users\Administrator\Desktop\FotoStudio2026\2_SLOJ_POSLOVNE_LOGIKE\PoslovnaLogika\obj\Debug\net8.0\PoslovnaLogika.pdb
+C:\Users\Administrator\Desktop\FotoStudio2026\2_SLOJ_POSLOVNE_LOGIKE\PoslovnaLogika\obj\Debug\net8.0\ref\PoslovnaLogika.dll

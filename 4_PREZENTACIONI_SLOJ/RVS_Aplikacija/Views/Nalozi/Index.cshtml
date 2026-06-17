@@ -1,0 +1,93 @@
+﻿@model List<BibliotekaKlasa.Modeli.NalogZaFotografisanje>
+@using BibliotekaKlasa.Modeli
+
+@{
+    ViewData["Title"] = "Nalozi za fotografisanje";
+
+    List<Klijent> klijenti = ViewBag.Klijenti as List<Klijent>;
+    List<Korisnik> fotografi = ViewBag.Fotografi as List<Korisnik>;
+}
+
+<h2>Nalozi za fotografisanje</h2>
+
+<form asp-action="Index" method="get" class="mb-3">
+    <div class="input-group">
+        <input type="text"
+               name="filter"
+               value="@ViewBag.Filter"
+               class="form-control"
+               placeholder="Pretraga po klijentu ili napomeni" />
+
+        <button type="submit" class="btn btn-primary">Pretraži</button>
+        <a asp-action="Index" class="btn btn-secondary">Poništi</a>
+    </div>
+</form>
+
+<div class="mb-3">
+    <a asp-action="Dodaj" class="btn btn-success">Dodaj novi nalog</a>
+
+    <a asp-action="StampaSpiska"
+       asp-route-filter="@ViewBag.Filter"
+       class="btn btn-outline-dark">
+        Štampa spiska
+    </a>
+</div>
+
+<table class="table table-bordered table-striped">
+    <thead>
+        <tr>
+            <th>ID naloga</th>
+            <th>Datum fotografisanja</th>
+            <th>Klijent</th>
+            <th>Fotograf</th>
+            <th>Vreme početka</th>
+            <th>Vreme završetka</th>
+            <th>Akcije</th>
+        </tr>
+    </thead>
+
+    <tbody>
+        @foreach (var nalog in Model)
+        {
+            var klijent = klijenti?.FirstOrDefault(k => k.KlijentID == nalog.KlijentID);
+            var fotograf = fotografi?.FirstOrDefault(f => f.KorisnikID == nalog.FotografID);
+
+            <tr>
+                <td>@nalog.NalogID</td>
+                <td>@nalog.DatumFotografisanja.ToString("dd.MM.yyyy")</td>
+
+                <td>
+                    @if (klijent != null)
+                    {
+                        @($"{klijent.Ime} {klijent.Prezime}")
+                    }
+                    else
+                    {
+                        @nalog.KlijentID
+                    }
+                </td>
+
+                <td>
+                    @if (fotograf != null)
+                    {
+                        @($"{fotograf.Ime} {fotograf.Prezime}")
+                    }
+                    else
+                    {
+                        @nalog.FotografID
+                    }
+                </td>
+
+                <td>@nalog.VremePocetka</td>
+                <td>@nalog.VremeZavrsetka</td>
+
+                <td>
+                    <a asp-action="Detalji" asp-route-id="@nalog.NalogID" class="btn btn-info btn-sm">Detalji</a>
+                    <a asp-action="Izmeni" asp-route-id="@nalog.NalogID" class="btn btn-warning btn-sm">Izmeni</a>
+                    <a asp-action="Obrisi" asp-route-id="@nalog.NalogID" class="btn btn-danger btn-sm">Obriši</a>
+                    <a asp-action="StampaDokumenta" asp-route-id="@nalog.NalogID" class="btn btn-dark btn-sm">Štampa</a>
+                </td>
+            </tr>
+        }
+    </tbody>
+</table>

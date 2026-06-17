@@ -1,0 +1,68 @@
+{
+  "openapi": "3.0.1",
+  "info": {
+    "title": "RVS_REST_API",
+    "version": "1.0"
+  },
+  "paths": {
+    "/api/ProveraApi/dodatna-usluga/{tipUsluge}": {
+      "get": {
+        "tags": [
+          "ProveraApi"
+        ],
+        "parameters": [
+          {
+            "name": "tipUsluge",
+            "in": "path",
+            "required": true,
+            "schema": {
+              "type": "string"
+            }
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "OK"
+          }
+        }
+      }
+    },
+    "/api/ProveraApi/provera": {
+      "get": {
+        "tags": [
+          "ProveraApi"
+        ],
+        "parameters": [
+          {
+            "name": "tipUsluge",
+            "in": "query",
+            "schema": {
+              "type": "string"
+            }
+          },
+          {
+            "name": "dodatnaUsluga",
+            "in": "query",
+            "schema": {
+              "type": "string"
+            }
+          },
+          {
+            "name": "napomena",
+            "in": "query",
+            "schema": {
+              "type": "string",
+              "default": ""
+            }
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "OK"
+          }
+        }
+      }
+    }
+  },
+  "components": { }
+}

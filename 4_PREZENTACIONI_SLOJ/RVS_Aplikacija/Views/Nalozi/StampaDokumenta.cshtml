@@ -1,0 +1,221 @@
+﻿@model BibliotekaKlasa.Modeli.NalogZaFotografisanje
+@using BibliotekaKlasa.Modeli
+
+@{
+    ViewData["Title"] = "Nalog za fotografisanje";
+    Layout = null;
+
+    Klijent klijent = ViewBag.Klijent as Klijent;
+    Korisnik fotograf = ViewBag.Fotograf as Korisnik;
+}
+
+<!DOCTYPE html>
+<html>
+<head>
+    <meta charset="utf-8" />
+    <title>Nalog za fotografisanje</title>
+
+    <style>
+        body {
+            font-family: "Times New Roman", serif;
+            margin: 40px;
+            color: #000;
+        }
+
+        .dugmad {
+            margin-bottom: 20px;
+        }
+
+        .studio {
+            text-align: center;
+            margin-top: 80px;
+            margin-bottom: 30px;
+            font-weight: bold;
+        }
+
+        .kontakt {
+            text-align: center;
+            font-size: 14px;
+            margin-bottom: 50px;
+        }
+
+        h1 {
+            text-align: center;
+            font-size: 22px;
+            margin-bottom: 30px;
+        }
+
+        .osnovni-podaci {
+            width: 70%;
+            margin: 0 auto 50px auto;
+            border-collapse: collapse;
+        }
+
+        .osnovni-podaci td {
+            border: 1px solid #000;
+            padding: 10px;
+            height: 28px;
+        }
+
+        .osnovni-podaci td:first-child {
+            width: 45%;
+            font-weight: bold;
+        }
+
+        .stavke-naslov {
+            margin-left: 10%;
+            font-weight: bold;
+            margin-bottom: 20px;
+        }
+
+        .stavke {
+            width: 80%;
+            margin: 0 auto 50px auto;
+            border-collapse: collapse;
+        }
+
+        .stavke th,
+        .stavke td {
+            padding: 10px;
+            text-align: left;
+            border-bottom: 1px solid #000;
+        }
+
+        .potpis {
+            margin-left: 10%;
+            margin-top: 60px;
+        }
+
+        .linija {
+            margin-top: 40px;
+            width: 200px;
+            border-bottom: 1px solid #000;
+        }
+
+        @@media print {
+            .dugmad {
+                display: none;
+            }
+        }
+    </style>
+</head>
+<body>
+
+    <div class="dugmad">
+        <button onclick="window.print()">Štampaj</button>
+        <button onclick="window.history.back()">Nazad</button>
+    </div>
+
+    <div class="studio">
+        FOTO STUDIO „FOTO ART”
+    </div>
+
+    <div class="kontakt">
+        Adresa: ____________________ | Telefon: ____________________ | Email: ____________________
+    </div>
+
+    <h1>NALOG ZA FOTOGRAFISANJE</h1>
+
+    <table class="osnovni-podaci">
+        <tr>
+            <td>ID naloga</td>
+            <td>@Model.NalogID</td>
+        </tr>
+        <tr>
+            <td>Datum fotografisanja</td>
+            <td>@Model.DatumFotografisanja.ToString("dd.MM.yyyy")</td>
+        </tr>
+        <tr>
+            <td>Klijent</td>
+            <td>
+                @if (klijent != null)
+                {
+                    @($"{klijent.Ime} {klijent.Prezime}")
+                }
+                else
+                {
+                    @Model.KlijentID
+                }
+            </td>
+        </tr>
+        <tr>
+            <td>Fotograf</td>
+            <td>
+                @if (fotograf != null)
+                {
+                    @($"{fotograf.Ime} {fotograf.Prezime}")
+                }
+                else
+                {
+                    @Model.FotografID
+                }
+            </td>
+        </tr>
+        <tr>
+            <td>Vreme početka</td>
+            <td>@Model.VremePocetka</td>
+        </tr>
+        <tr>
+            <td>Vreme završetka</td>
+            <td>@Model.VremeZavrsetka</td>
+        </tr>
+        <tr>
+            <td>Napomena</td>
+            <td>@Model.Napomena</td>
+        </tr>
+    </table>
+
+    <div class="stavke-naslov">
+        STAVKE USLUGA:
+    </div>
+
+    <table class="stavke">
+        <thead>
+            <tr>
+                <th>Tip fotografisanja</th>
+                <th>Trajanje</th>
+                <th>Cena</th>
+                <th>Dodatne usluge</th>
+            </tr>
+        </thead>
+        <tbody>
+            @foreach (var stavka in Model.Stavke)
+            {
+                <tr>
+                    <td>
+                        @if (stavka.TipUsluge != null)
+                        {
+                            @stavka.TipUsluge.NazivTipa
+                        }
+                        else
+                        {
+                            @stavka.TipUslugeID
+                        }
+                    </td>
+
+                    <td>@stavka.Trajanje min</td>
+
+                    <td>@stavka.Cena.ToString("N2") RSD</td>
+
+                    <td>
+                        @if (stavka.DodatnaUsluga != null)
+                        {
+                            @stavka.DodatnaUsluga.NazivDodatneUsluge
+                        }
+                        else
+                        {
+                            <span>/</span>
+                        }
+                    </td>
+                </tr>
+            }
+        </tbody>
+    </table>
+
+    <div class="potpis">
+        Potpis klijenta:
+        <div class="linija"></div>
+    </div>
+
+</body>
+</html>

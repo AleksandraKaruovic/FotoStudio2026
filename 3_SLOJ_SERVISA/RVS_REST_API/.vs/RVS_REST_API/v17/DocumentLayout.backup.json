@@ -1,0 +1,68 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\Administrator\\Desktop\\FotoStudio2026\\3_SLOJ_SERVISA\\RVS_REST_API\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{4458EF91-55E7-4F80-92DA-F57AC0EB2DEE}|RVS_REST_API.csproj|c:\\users\\administrator\\desktop\\fotostudio2026\\3_sloj_servisa\\rvs_rest_api\\ogranicenja\\praviladodatnihusluga.xml||{FA3CD31E-987B-443A-9B81-186104E8DAC1}",
+      "RelativeMoniker": "D:0:0:{4458EF91-55E7-4F80-92DA-F57AC0EB2DEE}|RVS_REST_API.csproj|solutionrelative:ogranicenja\\praviladodatnihusluga.xml||{FA3CD31E-987B-443A-9B81-186104E8DAC1}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4458EF91-55E7-4F80-92DA-F57AC0EB2DEE}|RVS_REST_API.csproj|c:\\users\\administrator\\desktop\\fotostudio2026\\3_sloj_servisa\\rvs_rest_api\\controllers\\proveraapicontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{4458EF91-55E7-4F80-92DA-F57AC0EB2DEE}|RVS_REST_API.csproj|solutionrelative:controllers\\proveraapicontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0133BAEA-7299-F826-AC1F-88B5CB17941C}|..\\..\\2_SLOJ_POSLOVNE_LOGIKE\\PoslovnaLogika\\PoslovnaLogika.csproj|c:\\users\\administrator\\desktop\\fotostudio2026\\2_sloj_poslovne_logike\\poslovnalogika\\pravila\\proveradodatneusluge.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 2,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "ProveraDodatneUsluge.cs",
+              "DocumentMoniker": "C:\\Users\\Administrator\\Desktop\\FotoStudio2026\\2_SLOJ_POSLOVNE_LOGIKE\\PoslovnaLogika\\Pravila\\ProveraDodatneUsluge.cs",
+              "RelativeDocumentMoniker": "..\\..\\2_SLOJ_POSLOVNE_LOGIKE\\PoslovnaLogika\\Pravila\\ProveraDodatneUsluge.cs",
+              "ToolTip": "C:\\Users\\Administrator\\Desktop\\FotoStudio2026\\2_SLOJ_POSLOVNE_LOGIKE\\PoslovnaLogika\\Pravila\\ProveraDodatneUsluge.cs",
+              "RelativeToolTip": "..\\..\\2_SLOJ_POSLOVNE_LOGIKE\\PoslovnaLogika\\Pravila\\ProveraDodatneUsluge.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-15T20:01:20.85Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "ProveraApiController.cs",
+              "DocumentMoniker": "C:\\Users\\Administrator\\Desktop\\FotoStudio2026\\3_SLOJ_SERVISA\\RVS_REST_API\\Controllers\\ProveraApiController.cs",
+              "RelativeDocumentMoniker": "Controllers\\ProveraApiController.cs",
+              "ToolTip": "C:\\Users\\Administrator\\Desktop\\FotoStudio2026\\3_SLOJ_SERVISA\\RVS_REST_API\\Controllers\\ProveraApiController.cs",
+              "RelativeToolTip": "Controllers\\ProveraApiController.cs",
+              "ViewState": "AgIAACUAAAAAAAAAAAAAAEIAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-13T22:59:42.51Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "pravilaDodatnihUsluga.xml",
+              "DocumentMoniker": "C:\\Users\\Administrator\\Desktop\\FotoStudio2026\\3_SLOJ_SERVISA\\RVS_REST_API\\Ogranicenja\\pravilaDodatnihUsluga.xml",
+              "RelativeDocumentMoniker": "Ogranicenja\\pravilaDodatnihUsluga.xml",
+              "ToolTip": "C:\\Users\\Administrator\\Desktop\\FotoStudio2026\\3_SLOJ_SERVISA\\RVS_REST_API\\Ogranicenja\\pravilaDodatnihUsluga.xml",
+              "RelativeToolTip": "Ogranicenja\\pravilaDodatnihUsluga.xml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003576|",
+              "WhenOpened": "2026-06-13T22:58:00.758Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,26 @@
+﻿@model BibliotekaKlasa.Modeli.NalogZaFotografisanje
+
+@{
+    ViewData["Title"] = "Brisanje naloga";
+}
+
+<h2>Brisanje naloga</h2>
+
+<div class="alert alert-danger">
+    Da li ste sigurni da želite da obrišete nalog za fotografisanje broj @Model.NalogID?
+</div>
+
+<div class="card mb-3">
+    <div class="card-body">
+        <p><strong>Datum fotografisanja:</strong> @Model.DatumFotografisanja.ToString("dd.MM.yyyy")</p>
+        <p><strong>Klijent ID:</strong> @Model.KlijentID</p>
+        <p><strong>Fotograf ID:</strong> @Model.FotografID</p>
+        <p><strong>Napomena:</strong> @Model.Napomena</p>
+    </div>
+</div>
+
+<form asp-action="Obrisi" method="post">
+    <input type="hidden" asp-for="NalogID" />
+    <button type="submit" class="btn btn-danger">Obriši</button>
+    <a asp-action="Index" class="btn btn-secondary">Odustani</a>
+</form>

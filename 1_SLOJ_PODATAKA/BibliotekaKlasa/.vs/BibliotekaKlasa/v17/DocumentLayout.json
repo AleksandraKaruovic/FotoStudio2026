@@ -1,0 +1,135 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\Administrator\\Desktop\\FotoStudio2026\\1_SLOJ_PODATAKA\\BibliotekaKlasa\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{5A3E3ABA-BFF0-1ED9-23A2-50EBBF287161}|BibliotekaKlasa.csproj|c:\\users\\administrator\\desktop\\fotostudio2026\\1_sloj_podataka\\bibliotekaklasa\\repozitorijumi\\stavkanalogarepo.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5A3E3ABA-BFF0-1ED9-23A2-50EBBF287161}|BibliotekaKlasa.csproj|solutionrelative:repozitorijumi\\stavkanalogarepo.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5A3E3ABA-BFF0-1ED9-23A2-50EBBF287161}|BibliotekaKlasa.csproj|c:\\users\\administrator\\desktop\\fotostudio2026\\1_sloj_podataka\\bibliotekaklasa\\modeli\\stavkanaloga.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5A3E3ABA-BFF0-1ED9-23A2-50EBBF287161}|BibliotekaKlasa.csproj|solutionrelative:modeli\\stavkanaloga.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5A3E3ABA-BFF0-1ED9-23A2-50EBBF287161}|BibliotekaKlasa.csproj|c:\\users\\administrator\\desktop\\fotostudio2026\\1_sloj_podataka\\bibliotekaklasa\\repozitorijumi\\korisnikrepo.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5A3E3ABA-BFF0-1ED9-23A2-50EBBF287161}|BibliotekaKlasa.csproj|solutionrelative:repozitorijumi\\korisnikrepo.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5A3E3ABA-BFF0-1ED9-23A2-50EBBF287161}|BibliotekaKlasa.csproj|c:\\users\\administrator\\desktop\\fotostudio2026\\1_sloj_podataka\\bibliotekaklasa\\repozitorijumi\\dodatnauslugasprepo.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5A3E3ABA-BFF0-1ED9-23A2-50EBBF287161}|BibliotekaKlasa.csproj|solutionrelative:repozitorijumi\\dodatnauslugasprepo.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5A3E3ABA-BFF0-1ED9-23A2-50EBBF287161}|BibliotekaKlasa.csproj|c:\\users\\administrator\\desktop\\fotostudio2026\\1_sloj_podataka\\bibliotekaklasa\\modeliposlovnelogike\\odgovordodatnausluga.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5A3E3ABA-BFF0-1ED9-23A2-50EBBF287161}|BibliotekaKlasa.csproj|solutionrelative:modeliposlovnelogike\\odgovordodatnausluga.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5A3E3ABA-BFF0-1ED9-23A2-50EBBF287161}|BibliotekaKlasa.csproj|c:\\users\\administrator\\desktop\\fotostudio2026\\1_sloj_podataka\\bibliotekaklasa\\modeliposlovnelogike\\pravilododatneusluge.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5A3E3ABA-BFF0-1ED9-23A2-50EBBF287161}|BibliotekaKlasa.csproj|solutionrelative:modeliposlovnelogike\\pravilododatneusluge.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5A3E3ABA-BFF0-1ED9-23A2-50EBBF287161}|BibliotekaKlasa.csproj|c:\\users\\administrator\\desktop\\fotostudio2026\\1_sloj_podataka\\bibliotekaklasa\\modeliposlovnelogike\\rezultatprovere.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5A3E3ABA-BFF0-1ED9-23A2-50EBBF287161}|BibliotekaKlasa.csproj|solutionrelative:modeliposlovnelogike\\rezultatprovere.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "StavkaNalogaRepo.cs",
+              "DocumentMoniker": "C:\\Users\\Administrator\\Desktop\\FotoStudio2026\\1_SLOJ_PODATAKA\\BibliotekaKlasa\\Repozitorijumi\\StavkaNalogaRepo.cs",
+              "RelativeDocumentMoniker": "Repozitorijumi\\StavkaNalogaRepo.cs",
+              "ToolTip": "C:\\Users\\Administrator\\Desktop\\FotoStudio2026\\1_SLOJ_PODATAKA\\BibliotekaKlasa\\Repozitorijumi\\StavkaNalogaRepo.cs",
+              "RelativeToolTip": "Repozitorijumi\\StavkaNalogaRepo.cs",
+              "ViewState": "AgIAACMAAAAAAAAAAAAkwDQAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-17T16:35:10.088Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "StavkaNaloga.cs",
+              "DocumentMoniker": "C:\\Users\\Administrator\\Desktop\\FotoStudio2026\\1_SLOJ_PODATAKA\\BibliotekaKlasa\\Modeli\\StavkaNaloga.cs",
+              "RelativeDocumentMoniker": "Modeli\\StavkaNaloga.cs",
+              "ToolTip": "C:\\Users\\Administrator\\Desktop\\FotoStudio2026\\1_SLOJ_PODATAKA\\BibliotekaKlasa\\Modeli\\StavkaNaloga.cs",
+              "RelativeToolTip": "Modeli\\StavkaNaloga.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABAAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-17T16:34:34.375Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "KorisnikRepo.cs",
+              "DocumentMoniker": "C:\\Users\\Administrator\\Desktop\\FotoStudio2026\\1_SLOJ_PODATAKA\\BibliotekaKlasa\\Repozitorijumi\\KorisnikRepo.cs",
+              "RelativeDocumentMoniker": "Repozitorijumi\\KorisnikRepo.cs",
+              "ToolTip": "C:\\Users\\Administrator\\Desktop\\FotoStudio2026\\1_SLOJ_PODATAKA\\BibliotekaKlasa\\Repozitorijumi\\KorisnikRepo.cs",
+              "RelativeToolTip": "Repozitorijumi\\KorisnikRepo.cs",
+              "ViewState": "AgIAABcAAAAAAAAAAAAAAC0AAAAfAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-15T22:19:41.17Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "DodatnaUslugaSPRepo.cs",
+              "DocumentMoniker": "C:\\Users\\Administrator\\Desktop\\FotoStudio2026\\1_SLOJ_PODATAKA\\BibliotekaKlasa\\Repozitorijumi\\DodatnaUslugaSPRepo.cs",
+              "RelativeDocumentMoniker": "Repozitorijumi\\DodatnaUslugaSPRepo.cs",
+              "ToolTip": "C:\\Users\\Administrator\\Desktop\\FotoStudio2026\\1_SLOJ_PODATAKA\\BibliotekaKlasa\\Repozitorijumi\\DodatnaUslugaSPRepo.cs",
+              "RelativeToolTip": "Repozitorijumi\\DodatnaUslugaSPRepo.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-15T22:18:51.38Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "RezultatProvere.cs",
+              "DocumentMoniker": "C:\\Users\\Administrator\\Desktop\\FotoStudio2026\\1_SLOJ_PODATAKA\\BibliotekaKlasa\\ModeliPoslovneLogike\\RezultatProvere.cs",
+              "RelativeDocumentMoniker": "ModeliPoslovneLogike\\RezultatProvere.cs",
+              "ToolTip": "C:\\Users\\Administrator\\Desktop\\FotoStudio2026\\1_SLOJ_PODATAKA\\BibliotekaKlasa\\ModeliPoslovneLogike\\RezultatProvere.cs",
+              "RelativeToolTip": "ModeliPoslovneLogike\\RezultatProvere.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-15T19:53:43.19Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "PraviloDodatneUsluge.cs",
+              "DocumentMoniker": "C:\\Users\\Administrator\\Desktop\\FotoStudio2026\\1_SLOJ_PODATAKA\\BibliotekaKlasa\\ModeliPoslovneLogike\\PraviloDodatneUsluge.cs",
+              "RelativeDocumentMoniker": "ModeliPoslovneLogike\\PraviloDodatneUsluge.cs",
+              "ToolTip": "C:\\Users\\Administrator\\Desktop\\FotoStudio2026\\1_SLOJ_PODATAKA\\BibliotekaKlasa\\ModeliPoslovneLogike\\PraviloDodatneUsluge.cs",
+              "RelativeToolTip": "ModeliPoslovneLogike\\PraviloDodatneUsluge.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-15T19:52:59.943Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "OdgovorDodatnaUsluga.cs",
+              "DocumentMoniker": "C:\\Users\\Administrator\\Desktop\\FotoStudio2026\\1_SLOJ_PODATAKA\\BibliotekaKlasa\\ModeliPoslovneLogike\\OdgovorDodatnaUsluga.cs",
+              "RelativeDocumentMoniker": "ModeliPoslovneLogike\\OdgovorDodatnaUsluga.cs",
+              "ToolTip": "C:\\Users\\Administrator\\Desktop\\FotoStudio2026\\1_SLOJ_PODATAKA\\BibliotekaKlasa\\ModeliPoslovneLogike\\OdgovorDodatnaUsluga.cs",
+              "RelativeToolTip": "ModeliPoslovneLogike\\OdgovorDodatnaUsluga.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-15T19:52:37.035Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

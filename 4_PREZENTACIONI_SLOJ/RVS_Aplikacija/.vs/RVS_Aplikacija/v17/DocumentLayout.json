@@ -1,0 +1,357 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\Administrator\\Desktop\\FotoStudio2026\\4_PREZENTACIONI_SLOJ\\RVS_Aplikacija\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{DB557C8B-2AF6-40F7-A493-F8C90DB794AC}|RVS_Aplikacija.csproj|c:\\users\\administrator\\desktop\\fotostudio2026\\4_prezentacioni_sloj\\rvs_aplikacija\\views\\nalozi\\stampadokumenta.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{DB557C8B-2AF6-40F7-A493-F8C90DB794AC}|RVS_Aplikacija.csproj|solutionrelative:views\\nalozi\\stampadokumenta.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{DB557C8B-2AF6-40F7-A493-F8C90DB794AC}|RVS_Aplikacija.csproj|c:\\users\\administrator\\desktop\\fotostudio2026\\4_prezentacioni_sloj\\rvs_aplikacija\\views\\nalozi\\detalji.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{DB557C8B-2AF6-40F7-A493-F8C90DB794AC}|RVS_Aplikacija.csproj|solutionrelative:views\\nalozi\\detalji.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{DB557C8B-2AF6-40F7-A493-F8C90DB794AC}|RVS_Aplikacija.csproj|c:\\users\\administrator\\desktop\\fotostudio2026\\4_prezentacioni_sloj\\rvs_aplikacija\\controllers\\nalozicontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{DB557C8B-2AF6-40F7-A493-F8C90DB794AC}|RVS_Aplikacija.csproj|solutionrelative:controllers\\nalozicontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{DB557C8B-2AF6-40F7-A493-F8C90DB794AC}|RVS_Aplikacija.csproj|c:\\users\\administrator\\desktop\\fotostudio2026\\4_prezentacioni_sloj\\rvs_aplikacija\\controllers\\nalogcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{DB557C8B-2AF6-40F7-A493-F8C90DB794AC}|RVS_Aplikacija.csproj|solutionrelative:controllers\\nalogcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{DB557C8B-2AF6-40F7-A493-F8C90DB794AC}|RVS_Aplikacija.csproj|c:\\users\\administrator\\desktop\\fotostudio2026\\4_prezentacioni_sloj\\rvs_aplikacija\\rvs_aplikacija.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{DB557C8B-2AF6-40F7-A493-F8C90DB794AC}|RVS_Aplikacija.csproj|solutionrelative:rvs_aplikacija.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4A3185FC-67EA-9F97-E921-C5250D435B1B}|..\\..\\1_SLOJ_PODATAKA\\BibliotekaKlasa\\BibliotekaKlasa.csproj|c:\\users\\administrator\\desktop\\fotostudio2026\\1_sloj_podataka\\bibliotekaklasa\\modeli\\nalogzafotografisanje.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{DB557C8B-2AF6-40F7-A493-F8C90DB794AC}|RVS_Aplikacija.csproj|c:\\users\\administrator\\desktop\\fotostudio2026\\4_prezentacioni_sloj\\rvs_aplikacija\\viewmodels\\nalogviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{DB557C8B-2AF6-40F7-A493-F8C90DB794AC}|RVS_Aplikacija.csproj|solutionrelative:viewmodels\\nalogviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{DB557C8B-2AF6-40F7-A493-F8C90DB794AC}|RVS_Aplikacija.csproj|c:\\users\\administrator\\desktop\\fotostudio2026\\4_prezentacioni_sloj\\rvs_aplikacija\\views\\nalozi\\izmeni.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{DB557C8B-2AF6-40F7-A493-F8C90DB794AC}|RVS_Aplikacija.csproj|solutionrelative:views\\nalozi\\izmeni.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{DB557C8B-2AF6-40F7-A493-F8C90DB794AC}|RVS_Aplikacija.csproj|c:\\users\\administrator\\desktop\\fotostudio2026\\4_prezentacioni_sloj\\rvs_aplikacija\\views\\nalozi\\dodaj.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{DB557C8B-2AF6-40F7-A493-F8C90DB794AC}|RVS_Aplikacija.csproj|solutionrelative:views\\nalozi\\dodaj.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0133BAEA-7299-F826-AC1F-88B5CB17941C}|..\\..\\2_SLOJ_POSLOVNE_LOGIKE\\PoslovnaLogika\\PoslovnaLogika.csproj|c:\\users\\administrator\\desktop\\fotostudio2026\\2_sloj_poslovne_logike\\poslovnalogika\\xml\\praviladodatnihusluga.xml||{FA3CD31E-987B-443A-9B81-186104E8DAC1}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{DB557C8B-2AF6-40F7-A493-F8C90DB794AC}|RVS_Aplikacija.csproj|c:\\users\\administrator\\desktop\\fotostudio2026\\4_prezentacioni_sloj\\rvs_aplikacija\\views\\nalozi\\stampaspiska.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{DB557C8B-2AF6-40F7-A493-F8C90DB794AC}|RVS_Aplikacija.csproj|solutionrelative:views\\nalozi\\stampaspiska.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{DB557C8B-2AF6-40F7-A493-F8C90DB794AC}|RVS_Aplikacija.csproj|c:\\users\\administrator\\desktop\\fotostudio2026\\4_prezentacioni_sloj\\rvs_aplikacija\\views\\nalozi\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{DB557C8B-2AF6-40F7-A493-F8C90DB794AC}|RVS_Aplikacija.csproj|solutionrelative:views\\nalozi\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{DB557C8B-2AF6-40F7-A493-F8C90DB794AC}|RVS_Aplikacija.csproj|c:\\users\\administrator\\desktop\\fotostudio2026\\4_prezentacioni_sloj\\rvs_aplikacija\\views\\shared\\_layout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{DB557C8B-2AF6-40F7-A493-F8C90DB794AC}|RVS_Aplikacija.csproj|solutionrelative:views\\shared\\_layout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{DB557C8B-2AF6-40F7-A493-F8C90DB794AC}|RVS_Aplikacija.csproj|c:\\users\\administrator\\desktop\\fotostudio2026\\4_prezentacioni_sloj\\rvs_aplikacija\\views\\nalog\\prijava.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{DB557C8B-2AF6-40F7-A493-F8C90DB794AC}|RVS_Aplikacija.csproj|solutionrelative:views\\nalog\\prijava.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{DB557C8B-2AF6-40F7-A493-F8C90DB794AC}|RVS_Aplikacija.csproj|c:\\users\\administrator\\desktop\\fotostudio2026\\4_prezentacioni_sloj\\rvs_aplikacija\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{DB557C8B-2AF6-40F7-A493-F8C90DB794AC}|RVS_Aplikacija.csproj|solutionrelative:appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{DB557C8B-2AF6-40F7-A493-F8C90DB794AC}|RVS_Aplikacija.csproj|c:\\users\\administrator\\desktop\\fotostudio2026\\4_prezentacioni_sloj\\rvs_aplikacija\\models\\odgovordodatnausluga.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{DB557C8B-2AF6-40F7-A493-F8C90DB794AC}|RVS_Aplikacija.csproj|solutionrelative:models\\odgovordodatnausluga.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{DB557C8B-2AF6-40F7-A493-F8C90DB794AC}|RVS_Aplikacija.csproj|c:\\users\\administrator\\desktop\\fotostudio2026\\4_prezentacioni_sloj\\rvs_aplikacija\\views\\nalozi\\obrisi.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{DB557C8B-2AF6-40F7-A493-F8C90DB794AC}|RVS_Aplikacija.csproj|solutionrelative:views\\nalozi\\obrisi.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{DB557C8B-2AF6-40F7-A493-F8C90DB794AC}|RVS_Aplikacija.csproj|c:\\users\\administrator\\desktop\\fotostudio2026\\4_prezentacioni_sloj\\rvs_aplikacija\\views\\pocetna\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{DB557C8B-2AF6-40F7-A493-F8C90DB794AC}|RVS_Aplikacija.csproj|solutionrelative:views\\pocetna\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{DB557C8B-2AF6-40F7-A493-F8C90DB794AC}|RVS_Aplikacija.csproj|c:\\users\\administrator\\desktop\\fotostudio2026\\4_prezentacioni_sloj\\rvs_aplikacija\\controllers\\pocetnacontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{DB557C8B-2AF6-40F7-A493-F8C90DB794AC}|RVS_Aplikacija.csproj|solutionrelative:controllers\\pocetnacontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{DB557C8B-2AF6-40F7-A493-F8C90DB794AC}|RVS_Aplikacija.csproj|c:\\users\\administrator\\desktop\\fotostudio2026\\4_prezentacioni_sloj\\rvs_aplikacija\\viewmodels\\stavkanalogaviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{DB557C8B-2AF6-40F7-A493-F8C90DB794AC}|RVS_Aplikacija.csproj|solutionrelative:viewmodels\\stavkanalogaviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{DB557C8B-2AF6-40F7-A493-F8C90DB794AC}|RVS_Aplikacija.csproj|c:\\users\\administrator\\desktop\\fotostudio2026\\4_prezentacioni_sloj\\rvs_aplikacija\\viewmodels\\prijavaviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{DB557C8B-2AF6-40F7-A493-F8C90DB794AC}|RVS_Aplikacija.csproj|solutionrelative:viewmodels\\prijavaviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 4,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "NalogZaFotografisanje.cs",
+              "DocumentMoniker": "C:\\Users\\Administrator\\Desktop\\FotoStudio2026\\1_SLOJ_PODATAKA\\BibliotekaKlasa\\Modeli\\NalogZaFotografisanje.cs",
+              "RelativeDocumentMoniker": "..\\..\\1_SLOJ_PODATAKA\\BibliotekaKlasa\\Modeli\\NalogZaFotografisanje.cs",
+              "ToolTip": "C:\\Users\\Administrator\\Desktop\\FotoStudio2026\\1_SLOJ_PODATAKA\\BibliotekaKlasa\\Modeli\\NalogZaFotografisanje.cs",
+              "RelativeToolTip": "..\\..\\1_SLOJ_PODATAKA\\BibliotekaKlasa\\Modeli\\NalogZaFotografisanje.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA0AAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-15T20:52:46.062Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "NaloziController.cs",
+              "DocumentMoniker": "C:\\Users\\Administrator\\Desktop\\FotoStudio2026\\4_PREZENTACIONI_SLOJ\\RVS_Aplikacija\\Controllers\\NaloziController.cs",
+              "RelativeDocumentMoniker": "Controllers\\NaloziController.cs",
+              "ToolTip": "C:\\Users\\Administrator\\Desktop\\FotoStudio2026\\4_PREZENTACIONI_SLOJ\\RVS_Aplikacija\\Controllers\\NaloziController.cs",
+              "RelativeToolTip": "Controllers\\NaloziController.cs",
+              "ViewState": "AgIAAOYAAAAAAAAAAAAAAMYAAAAqAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-14T17:45:42.505Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 17,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "C:\\Users\\Administrator\\Desktop\\FotoStudio2026\\4_PREZENTACIONI_SLOJ\\RVS_Aplikacija\\Views\\Pocetna\\Index.cshtml",
+              "RelativeDocumentMoniker": "Views\\Pocetna\\Index.cshtml",
+              "ToolTip": "C:\\Users\\Administrator\\Desktop\\FotoStudio2026\\4_PREZENTACIONI_SLOJ\\RVS_Aplikacija\\Views\\Pocetna\\Index.cshtml",
+              "RelativeToolTip": "Views\\Pocetna\\Index.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAAGAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-06-13T23:32:51.458Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Detalji.cshtml",
+              "DocumentMoniker": "C:\\Users\\Administrator\\Desktop\\FotoStudio2026\\4_PREZENTACIONI_SLOJ\\RVS_Aplikacija\\Views\\Nalozi\\Detalji.cshtml",
+              "RelativeDocumentMoniker": "Views\\Nalozi\\Detalji.cshtml",
+              "ToolTip": "C:\\Users\\Administrator\\Desktop\\FotoStudio2026\\4_PREZENTACIONI_SLOJ\\RVS_Aplikacija\\Views\\Nalozi\\Detalji.cshtml",
+              "RelativeToolTip": "Views\\Nalozi\\Detalji.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAAXAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-06-14T17:53:47.931Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "StampaDokumenta.cshtml",
+              "DocumentMoniker": "C:\\Users\\Administrator\\Desktop\\FotoStudio2026\\4_PREZENTACIONI_SLOJ\\RVS_Aplikacija\\Views\\Nalozi\\StampaDokumenta.cshtml",
+              "RelativeDocumentMoniker": "Views\\Nalozi\\StampaDokumenta.cshtml",
+              "ToolTip": "C:\\Users\\Administrator\\Desktop\\FotoStudio2026\\4_PREZENTACIONI_SLOJ\\RVS_Aplikacija\\Views\\Nalozi\\StampaDokumenta.cshtml",
+              "RelativeToolTip": "Views\\Nalozi\\StampaDokumenta.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABMAAAAyAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-06-14T20:46:35.288Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "Prijava.cshtml",
+              "DocumentMoniker": "C:\\Users\\Administrator\\Desktop\\FotoStudio2026\\4_PREZENTACIONI_SLOJ\\RVS_Aplikacija\\Views\\Nalog\\Prijava.cshtml",
+              "RelativeDocumentMoniker": "Views\\Nalog\\Prijava.cshtml",
+              "ToolTip": "C:\\Users\\Administrator\\Desktop\\FotoStudio2026\\4_PREZENTACIONI_SLOJ\\RVS_Aplikacija\\Views\\Nalog\\Prijava.cshtml",
+              "RelativeToolTip": "Views\\Nalog\\Prijava.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABwAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-06-14T20:18:41.766Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "Dodaj.cshtml",
+              "DocumentMoniker": "C:\\Users\\Administrator\\Desktop\\FotoStudio2026\\4_PREZENTACIONI_SLOJ\\RVS_Aplikacija\\Views\\Nalozi\\Dodaj.cshtml",
+              "RelativeDocumentMoniker": "Views\\Nalozi\\Dodaj.cshtml",
+              "ToolTip": "C:\\Users\\Administrator\\Desktop\\FotoStudio2026\\4_PREZENTACIONI_SLOJ\\RVS_Aplikacija\\Views\\Nalozi\\Dodaj.cshtml",
+              "RelativeToolTip": "Views\\Nalozi\\Dodaj.cshtml",
+              "ViewState": "AgIAAEwAAAAAAAAAAAAAwHQAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-06-14T17:55:01.294Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "NalogController.cs",
+              "DocumentMoniker": "C:\\Users\\Administrator\\Desktop\\FotoStudio2026\\4_PREZENTACIONI_SLOJ\\RVS_Aplikacija\\Controllers\\NalogController.cs",
+              "RelativeDocumentMoniker": "Controllers\\NalogController.cs",
+              "ToolTip": "C:\\Users\\Administrator\\Desktop\\FotoStudio2026\\4_PREZENTACIONI_SLOJ\\RVS_Aplikacija\\Controllers\\NalogController.cs",
+              "RelativeToolTip": "Controllers\\NalogController.cs",
+              "ViewState": "AgIAABIAAAAAAAAAAAAAABoAAAA8AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-14T19:17:44.216Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "Izmeni.cshtml",
+              "DocumentMoniker": "C:\\Users\\Administrator\\Desktop\\FotoStudio2026\\4_PREZENTACIONI_SLOJ\\RVS_Aplikacija\\Views\\Nalozi\\Izmeni.cshtml",
+              "RelativeDocumentMoniker": "Views\\Nalozi\\Izmeni.cshtml",
+              "ToolTip": "C:\\Users\\Administrator\\Desktop\\FotoStudio2026\\4_PREZENTACIONI_SLOJ\\RVS_Aplikacija\\Views\\Nalozi\\Izmeni.cshtml",
+              "RelativeToolTip": "Views\\Nalozi\\Izmeni.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAHgAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-06-14T18:58:20.167Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "RVS_Aplikacija.csproj",
+              "DocumentMoniker": "C:\\Users\\Administrator\\Desktop\\FotoStudio2026\\4_PREZENTACIONI_SLOJ\\RVS_Aplikacija\\RVS_Aplikacija.csproj",
+              "RelativeDocumentMoniker": "RVS_Aplikacija.csproj",
+              "ToolTip": "C:\\Users\\Administrator\\Desktop\\FotoStudio2026\\4_PREZENTACIONI_SLOJ\\RVS_Aplikacija\\RVS_Aplikacija.csproj",
+              "RelativeToolTip": "RVS_Aplikacija.csproj",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA0AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2026-06-14T18:27:16.065Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "C:\\Users\\Administrator\\Desktop\\FotoStudio2026\\4_PREZENTACIONI_SLOJ\\RVS_Aplikacija\\Views\\Nalozi\\Index.cshtml",
+              "RelativeDocumentMoniker": "Views\\Nalozi\\Index.cshtml",
+              "ToolTip": "C:\\Users\\Administrator\\Desktop\\FotoStudio2026\\4_PREZENTACIONI_SLOJ\\RVS_Aplikacija\\Views\\Nalozi\\Index.cshtml",
+              "RelativeToolTip": "Views\\Nalozi\\Index.cshtml",
+              "ViewState": "AgIAADUAAAAAAAAAAAAmwFwAAAAIAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-06-14T17:53:01.188Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "NalogViewModel.cs",
+              "DocumentMoniker": "C:\\Users\\Administrator\\Desktop\\FotoStudio2026\\4_PREZENTACIONI_SLOJ\\RVS_Aplikacija\\ViewModels\\NalogViewModel.cs",
+              "RelativeDocumentMoniker": "ViewModels\\NalogViewModel.cs",
+              "ToolTip": "C:\\Users\\Administrator\\Desktop\\FotoStudio2026\\4_PREZENTACIONI_SLOJ\\RVS_Aplikacija\\ViewModels\\NalogViewModel.cs",
+              "RelativeToolTip": "ViewModels\\NalogViewModel.cs",
+              "ViewState": "AgIAABAAAAAAAAAAAAAAACMAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-13T23:28:45.981Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "PravilaDodatnihUsluga.xml",
+              "DocumentMoniker": "C:\\Users\\Administrator\\Desktop\\FotoStudio2026\\2_SLOJ_POSLOVNE_LOGIKE\\PoslovnaLogika\\XML\\PravilaDodatnihUsluga.xml",
+              "RelativeDocumentMoniker": "..\\..\\2_SLOJ_POSLOVNE_LOGIKE\\PoslovnaLogika\\XML\\PravilaDodatnihUsluga.xml",
+              "ToolTip": "C:\\Users\\Administrator\\Desktop\\FotoStudio2026\\2_SLOJ_POSLOVNE_LOGIKE\\PoslovnaLogika\\XML\\PravilaDodatnihUsluga.xml",
+              "RelativeToolTip": "..\\..\\2_SLOJ_POSLOVNE_LOGIKE\\PoslovnaLogika\\XML\\PravilaDodatnihUsluga.xml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABkAAAAYAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003576|",
+              "WhenOpened": "2026-06-15T20:22:14.95Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "_Layout.cshtml",
+              "DocumentMoniker": "C:\\Users\\Administrator\\Desktop\\FotoStudio2026\\4_PREZENTACIONI_SLOJ\\RVS_Aplikacija\\Views\\Shared\\_Layout.cshtml",
+              "RelativeDocumentMoniker": "Views\\Shared\\_Layout.cshtml",
+              "ToolTip": "C:\\Users\\Administrator\\Desktop\\FotoStudio2026\\4_PREZENTACIONI_SLOJ\\RVS_Aplikacija\\Views\\Shared\\_Layout.cshtml",
+              "RelativeToolTip": "Views\\Shared\\_Layout.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAADcAAAArAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-06-14T17:55:44.969Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "OdgovorDodatnaUsluga.cs",
+              "DocumentMoniker": "C:\\Users\\Administrator\\Desktop\\FotoStudio2026\\4_PREZENTACIONI_SLOJ\\RVS_Aplikacija\\Models\\OdgovorDodatnaUsluga.cs",
+              "RelativeDocumentMoniker": "Models\\OdgovorDodatnaUsluga.cs",
+              "ToolTip": "C:\\Users\\Administrator\\Desktop\\FotoStudio2026\\4_PREZENTACIONI_SLOJ\\RVS_Aplikacija\\Models\\OdgovorDodatnaUsluga.cs",
+              "RelativeToolTip": "Models\\OdgovorDodatnaUsluga.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAcAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-14T18:17:49.742Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "StampaSpiska.cshtml",
+              "DocumentMoniker": "C:\\Users\\Administrator\\Desktop\\FotoStudio2026\\4_PREZENTACIONI_SLOJ\\RVS_Aplikacija\\Views\\Nalozi\\StampaSpiska.cshtml",
+              "RelativeDocumentMoniker": "Views\\Nalozi\\StampaSpiska.cshtml",
+              "ToolTip": "C:\\Users\\Administrator\\Desktop\\FotoStudio2026\\4_PREZENTACIONI_SLOJ\\RVS_Aplikacija\\Views\\Nalozi\\StampaSpiska.cshtml",
+              "RelativeToolTip": "Views\\Nalozi\\StampaSpiska.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAJoAAAAHAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-06-14T20:32:55.192Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 18,
+              "Title": "PocetnaController.cs",
+              "DocumentMoniker": "C:\\Users\\Administrator\\Desktop\\FotoStudio2026\\4_PREZENTACIONI_SLOJ\\RVS_Aplikacija\\Controllers\\PocetnaController.cs",
+              "RelativeDocumentMoniker": "Controllers\\PocetnaController.cs",
+              "ToolTip": "C:\\Users\\Administrator\\Desktop\\FotoStudio2026\\4_PREZENTACIONI_SLOJ\\RVS_Aplikacija\\Controllers\\PocetnaController.cs",
+              "RelativeToolTip": "Controllers\\PocetnaController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABAAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-13T23:30:08.165Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 19,
+              "Title": "StavkaNalogaViewModel.cs",
+              "DocumentMoniker": "C:\\Users\\Administrator\\Desktop\\FotoStudio2026\\4_PREZENTACIONI_SLOJ\\RVS_Aplikacija\\ViewModels\\StavkaNalogaViewModel.cs",
+              "RelativeDocumentMoniker": "ViewModels\\StavkaNalogaViewModel.cs",
+              "ToolTip": "C:\\Users\\Administrator\\Desktop\\FotoStudio2026\\4_PREZENTACIONI_SLOJ\\RVS_Aplikacija\\ViewModels\\StavkaNalogaViewModel.cs",
+              "RelativeToolTip": "ViewModels\\StavkaNalogaViewModel.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABkAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-13T23:28:13.246Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "appsettings.json",
+              "DocumentMoniker": "C:\\Users\\Administrator\\Desktop\\FotoStudio2026\\4_PREZENTACIONI_SLOJ\\RVS_Aplikacija\\appsettings.json",
+              "RelativeDocumentMoniker": "appsettings.json",
+              "ToolTip": "C:\\Users\\Administrator\\Desktop\\FotoStudio2026\\4_PREZENTACIONI_SLOJ\\RVS_Aplikacija\\appsettings.json",
+              "RelativeToolTip": "appsettings.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAYAAAAsAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2026-06-13T23:22:46.45Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 16,
+              "Title": "Obrisi.cshtml",
+              "DocumentMoniker": "C:\\Users\\Administrator\\Desktop\\FotoStudio2026\\4_PREZENTACIONI_SLOJ\\RVS_Aplikacija\\Views\\Nalozi\\Obrisi.cshtml",
+              "RelativeDocumentMoniker": "Views\\Nalozi\\Obrisi.cshtml",
+              "ToolTip": "C:\\Users\\Administrator\\Desktop\\FotoStudio2026\\4_PREZENTACIONI_SLOJ\\RVS_Aplikacija\\Views\\Nalozi\\Obrisi.cshtml",
+              "RelativeToolTip": "Views\\Nalozi\\Obrisi.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABkAAAAHAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-06-14T17:54:26.205Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 20,
+              "Title": "PrijavaViewModel.cs",
+              "DocumentMoniker": "C:\\Users\\Administrator\\Desktop\\FotoStudio2026\\4_PREZENTACIONI_SLOJ\\RVS_Aplikacija\\ViewModels\\PrijavaViewModel.cs",
+              "RelativeDocumentMoniker": "ViewModels\\PrijavaViewModel.cs",
+              "ToolTip": "C:\\Users\\Administrator\\Desktop\\FotoStudio2026\\4_PREZENTACIONI_SLOJ\\RVS_Aplikacija\\ViewModels\\PrijavaViewModel.cs",
+              "RelativeToolTip": "ViewModels\\PrijavaViewModel.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA8AAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-13T23:27:37.676Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

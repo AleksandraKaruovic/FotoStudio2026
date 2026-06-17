@@ -1,0 +1,111 @@
+CREATE DATABASE FotoStudio2026;
+GO
+
+USE FotoStudio2026;
+GO
+
+CREATE TABLE Korisnici
+(
+    KorisnikID INT IDENTITY(1,1) PRIMARY KEY,
+    KorisnickoIme NVARCHAR(50) NOT NULL UNIQUE,
+    Lozinka NVARCHAR(100) NOT NULL,
+    Ime NVARCHAR(50) NOT NULL,
+    Prezime NVARCHAR(50) NOT NULL,
+    Uloga NVARCHAR(30) NOT NULL
+);
+GO
+
+CREATE TABLE Klijenti
+(
+    KlijentID INT IDENTITY(1,1) PRIMARY KEY,
+    Ime NVARCHAR(50) NOT NULL,
+    Prezime NVARCHAR(50) NOT NULL,
+    Telefon NVARCHAR(30) NOT NULL,
+    Email NVARCHAR(100) NULL
+);
+GO
+
+CREATE TABLE TipoviUsluga
+(
+    TipUslugeID INT IDENTITY(1,1) PRIMARY KEY,
+    NazivTipa NVARCHAR(100) NOT NULL UNIQUE,
+    Opis NVARCHAR(300) NULL
+);
+GO
+
+CREATE TABLE DodatneUsluge
+(
+    DodatnaUslugaID INT IDENTITY(1,1) PRIMARY KEY,
+    NazivDodatneUsluge NVARCHAR(100) NOT NULL UNIQUE,
+    Cena DECIMAL(10,2) NOT NULL
+);
+GO
+
+CREATE TABLE NaloziZaFotografisanje
+(
+    NalogID INT IDENTITY(1,1) PRIMARY KEY,
+    DatumFotografisanja DATE NOT NULL,
+    KlijentID INT NOT NULL,
+    FotografID INT NOT NULL,
+    VremePocetka TIME NOT NULL,
+    VremeZavrsetka TIME NOT NULL,
+    Napomena NVARCHAR(500) NULL,
+
+    CONSTRAINT FK_Nalozi_Klijenti
+        FOREIGN KEY (KlijentID) REFERENCES Klijenti(KlijentID),
+
+    CONSTRAINT FK_Nalozi_Korisnici
+        FOREIGN KEY (FotografID) REFERENCES Korisnici(KorisnikID)
+);
+GO
+
+CREATE TABLE StavkeNaloga
+(
+    StavkaID INT IDENTITY(1,1) PRIMARY KEY,
+    NalogID INT NOT NULL,
+    TipUslugeID INT NOT NULL,
+    DodatnaUslugaID INT NULL,
+    Trajanje INT NOT NULL,
+    Cena DECIMAL(10,2) NOT NULL,
+
+    CONSTRAINT FK_Stavke_Nalozi
+        FOREIGN KEY (NalogID) REFERENCES NaloziZaFotografisanje(NalogID)
+        ON DELETE CASCADE,
+
+    CONSTRAINT FK_Stavke_TipoviUsluga
+        FOREIGN KEY (TipUslugeID) REFERENCES TipoviUsluga(TipUslugeID),
+
+    CONSTRAINT FK_Stavke_DodatneUsluge
+        FOREIGN KEY (DodatnaUslugaID) REFERENCES DodatneUsluge(DodatnaUslugaID)
+);
+GO
+
+INSERT INTO Korisnici
+(KorisnickoIme, Lozinka, Ime, Prezime, Uloga)
+VALUES
+('admin', 'admin123', 'Aleksandra', 'Karuovic', 'Administrator'),
+('fotograf1', 'foto123', 'Marko', 'Markovic', 'Fotograf');
+GO
+
+INSERT INTO Klijenti
+(Ime, Prezime, Telefon, Email)
+VALUES
+('Ana', 'Anic', '0601234567', 'ana@gmail.com'),
+('Jovan', 'Jovanovic', '061222333', 'jovan@gmail.com');
+GO
+
+INSERT INTO TipoviUsluga
+(NazivTipa, Opis)
+VALUES
+('Studio', 'Fotografisanje u fotografskom studiju'),
+('Skola', 'Fotografisanje u skolskoj ustanovi'),
+('Drugo', 'Ostali tipovi fotografisanja');
+GO
+
+INSERT INTO DodatneUsluge
+(NazivDodatneUsluge, Cena)
+VALUES
+('Rasveta', 2000.00),
+('Scenografija', 3000.00),
+('Posebna napomena', 0.00);
+GO

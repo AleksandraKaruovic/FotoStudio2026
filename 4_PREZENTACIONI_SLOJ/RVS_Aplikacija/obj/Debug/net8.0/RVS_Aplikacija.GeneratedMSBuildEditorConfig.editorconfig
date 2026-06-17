@@ -1,0 +1,77 @@
+is_global = true
+build_property.TargetFramework = net8.0
+build_property.TargetPlatformMinVersion = 
+build_property.UsingMicrosoftNETSdkWeb = true
+build_property.ProjectTypeGuids = 
+build_property.InvariantGlobalization = 
+build_property.PlatformNeutralAssembly = 
+build_property.EnforceExtendedAnalyzerRules = 
+build_property._SupportedPlatformList = Linux,macOS,Windows
+build_property.RootNamespace = RVS_Aplikacija
+build_property.RootNamespace = RVS_Aplikacija
+build_property.ProjectDir = C:\Users\Administrator\Desktop\FotoStudio2026\4_PREZENTACIONI_SLOJ\RVS_Aplikacija\
+build_property.EnableComHosting = 
+build_property.EnableGeneratedComInterfaceComImportInterop = 
+build_property.RazorLangVersion = 8.0
+build_property.SupportLocalizedComponentNames = 
+build_property.GenerateRazorMetadataSourceChecksumAttributes = 
+build_property.MSBuildProjectDirectory = C:\Users\Administrator\Desktop\FotoStudio2026\4_PREZENTACIONI_SLOJ\RVS_Aplikacija
+build_property._RazorSourceGeneratorDebug = 
+build_property.EffectiveAnalysisLevelStyle = 8.0
+build_property.EnableCodeStyleSeverity = 
+
+[C:/Users/Administrator/Desktop/FotoStudio2026/4_PREZENTACIONI_SLOJ/RVS_Aplikacija/Views/Nalog/Prijava.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcTmFsb2dcUHJpamF2YS5jc2h0bWw=
+build_metadata.AdditionalFiles.CssScope = 
+
+[C:/Users/Administrator/Desktop/FotoStudio2026/4_PREZENTACIONI_SLOJ/RVS_Aplikacija/Views/Nalozi/Detalji.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcTmFsb3ppXERldGFsamkuY3NodG1s
+build_metadata.AdditionalFiles.CssScope = 
+
+[C:/Users/Administrator/Desktop/FotoStudio2026/4_PREZENTACIONI_SLOJ/RVS_Aplikacija/Views/Nalozi/Dodaj.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcTmFsb3ppXERvZGFqLmNzaHRtbA==
+build_metadata.AdditionalFiles.CssScope = 
+
+[C:/Users/Administrator/Desktop/FotoStudio2026/4_PREZENTACIONI_SLOJ/RVS_Aplikacija/Views/Nalozi/Index.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcTmFsb3ppXEluZGV4LmNzaHRtbA==
+build_metadata.AdditionalFiles.CssScope = 
+
+[C:/Users/Administrator/Desktop/FotoStudio2026/4_PREZENTACIONI_SLOJ/RVS_Aplikacija/Views/Nalozi/Izmeni.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcTmFsb3ppXEl6bWVuaS5jc2h0bWw=
+build_metadata.AdditionalFiles.CssScope = 
+
+[C:/Users/Administrator/Desktop/FotoStudio2026/4_PREZENTACIONI_SLOJ/RVS_Aplikacija/Views/Nalozi/Obrisi.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcTmFsb3ppXE9icmlzaS5jc2h0bWw=
+build_metadata.AdditionalFiles.CssScope = 
+
+[C:/Users/Administrator/Desktop/FotoStudio2026/4_PREZENTACIONI_SLOJ/RVS_Aplikacija/Views/Nalozi/StampaDokumenta.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcTmFsb3ppXFN0YW1wYURva3VtZW50YS5jc2h0bWw=
+build_metadata.AdditionalFiles.CssScope = 
+
+[C:/Users/Administrator/Desktop/FotoStudio2026/4_PREZENTACIONI_SLOJ/RVS_Aplikacija/Views/Nalozi/StampaSpiska.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcTmFsb3ppXFN0YW1wYVNwaXNrYS5jc2h0bWw=
+build_metadata.AdditionalFiles.CssScope = 
+
+[C:/Users/Administrator/Desktop/FotoStudio2026/4_PREZENTACIONI_SLOJ/RVS_Aplikacija/Views/Pocetna/Index.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcUG9jZXRuYVxJbmRleC5jc2h0bWw=
+build_metadata.AdditionalFiles.CssScope = 
+
+[C:/Users/Administrator/Desktop/FotoStudio2026/4_PREZENTACIONI_SLOJ/RVS_Aplikacija/Views/Shared/Error.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcU2hhcmVkXEVycm9yLmNzaHRtbA==
+build_metadata.AdditionalFiles.CssScope = 
+
+[C:/Users/Administrator/Desktop/FotoStudio2026/4_PREZENTACIONI_SLOJ/RVS_Aplikacija/Views/Shared/_ValidationScriptsPartial.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcU2hhcmVkXF9WYWxpZGF0aW9uU2NyaXB0c1BhcnRpYWwuY3NodG1s
+build_metadata.AdditionalFiles.CssScope = 
+
+[C:/Users/Administrator/Desktop/FotoStudio2026/4_PREZENTACIONI_SLOJ/RVS_Aplikacija/Views/_ViewImports.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcX1ZpZXdJbXBvcnRzLmNzaHRtbA==
+build_metadata.AdditionalFiles.CssScope = 
+
+[C:/Users/Administrator/Desktop/FotoStudio2026/4_PREZENTACIONI_SLOJ/RVS_Aplikacija/Views/_ViewStart.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcX1ZpZXdTdGFydC5jc2h0bWw=
+build_metadata.AdditionalFiles.CssScope = 
+
+[C:/Users/Administrator/Desktop/FotoStudio2026/4_PREZENTACIONI_SLOJ/RVS_Aplikacija/Views/Shared/_Layout.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcU2hhcmVkXF9MYXlvdXQuY3NodG1s
+build_metadata.AdditionalFiles.CssScope = b-8luwbu9kdv

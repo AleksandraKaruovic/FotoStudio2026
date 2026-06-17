@@ -1,0 +1,99 @@
+﻿@model BibliotekaKlasa.Modeli.NalogZaFotografisanje
+@using BibliotekaKlasa.Modeli
+
+@{
+    ViewData["Title"] = "Detalji naloga";
+
+    Klijent klijent = ViewBag.Klijent as Klijent;
+    Korisnik fotograf = ViewBag.Fotograf as Korisnik;
+}
+
+<h2>Detalji naloga za fotografisanje</h2>
+
+<div class="card mb-3">
+    <div class="card-header">
+        Osnovni podaci o nalogu
+    </div>
+    <div class="card-body">
+        <p><strong>ID naloga:</strong> @Model.NalogID</p>
+        <p><strong>Datum fotografisanja:</strong> @Model.DatumFotografisanja.ToString("dd.MM.yyyy")</p>
+
+        <p>
+            <strong>Klijent:</strong>
+            @if (klijent != null)
+            {
+                @($"{klijent.Ime} {klijent.Prezime}")
+            }
+            else
+            {
+                @Model.KlijentID
+            }
+        </p>
+
+        <p>
+            <strong>Fotograf:</strong>
+            @if (fotograf != null)
+            {
+                @($"{fotograf.Ime} {fotograf.Prezime}")
+            }
+            else
+            {
+                @Model.FotografID
+            }
+        </p>
+
+        <p><strong>Vreme početka:</strong> @Model.VremePocetka</p>
+        <p><strong>Vreme završetka:</strong> @Model.VremeZavrsetka</p>
+        <p><strong>Napomena:</strong> @Model.Napomena</p>
+    </div>
+</div>
+
+<h4>Stavke naloga</h4>
+
+<table class="table table-bordered">
+    <thead>
+        <tr>
+            <th>Stavka ID</th>
+            <th>Tip usluge</th>
+            <th>Dodatna usluga</th>
+            <th>Trajanje</th>
+            <th>Cena</th>
+        </tr>
+    </thead>
+    <tbody>
+        @foreach (var stavka in Model.Stavke)
+        {
+            <tr>
+                <td>@stavka.StavkaID</td>
+
+                <td>
+                    @if (stavka.TipUsluge != null)
+                    {
+                        @stavka.TipUsluge.NazivTipa
+                    }
+                    else
+                    {
+                        @stavka.TipUslugeID
+                    }
+                </td>
+
+                <td>
+                    @if (stavka.DodatnaUsluga != null)
+                    {
+                        @stavka.DodatnaUsluga.NazivDodatneUsluge
+                    }
+                    else
+                    {
+                        <span>/</span>
+                    }
+                </td>
+
+                <td>@stavka.Trajanje min</td>
+                <td>@stavka.Cena.ToString("N2") RSD</td>
+            </tr>
+        }
+    </tbody>
+</table>
+
+<a asp-action="Index" class="btn btn-secondary">Nazad</a>
+<a asp-action="StampaDokumenta" asp-route-id="@Model.NalogID" class="btn btn-dark">Štampa dokumenta</a>
